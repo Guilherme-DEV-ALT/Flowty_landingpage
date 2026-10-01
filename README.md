@@ -1,118 +1,73 @@
-# 🐾 Flowty - Clínica Veterinária
+# Flowty | Clínica veterinária e petshop
 
-> **Site institucional moderno para clínica veterinária completa**
+**Interface web para apresentar serviços e demonstrar um fluxo de agendamento.**
 
-## 📋 Sobre o Projeto
+Projeto de front-end com HTML, CSS e JavaScript, desenvolvido para praticar estruturação de páginas, design responsivo e interação com o usuário.
 
-Este é um site institucional desenvolvido para a **Flowty Clínica Veterinária**, uma clínica que oferece serviços médicos veterinários, estética animal (banho e tosa) e petshop.
+## O que o projeto demonstra
 
-### 🎯 Objetivo
-Criar uma presença digital profissional que:
-- Apresente os serviços da clínica de forma organizada
-- Facilite o contato e agendamento pelos clientes  
-- Transmita confiança e profissionalismo
-- Funcione perfeitamente em dispositivos móveis
+- Organização de serviços veterinários, banho e tosa, petshop e farmácia.
+- Navegação por seções e menu para dispositivos móveis.
+- Modais de serviços e seleção de itens com cálculo do total.
+- Simulação de agendamento com unidade, data, horário e validações.
+- Alternância de unidades no mapa e notificações de orientação.
 
-## 🛠️ Tecnologias Utilizadas
+> O agendamento é uma simulação no navegador. Não há backend, persistência de reservas ou integração com uma agenda real. O calendário usa dados demonstrativos de maio de 2026; contatos e links de WhatsApp incluem valores de exemplo.
 
-| Tecnologia | Função | Por que usar? |
-|------------|--------|---------------|
-| **HTML5** | Estrutura da página | Semântico e acessível |
-| **CSS3** | Estilização visual | Flexível e moderno |
-| **JavaScript** | Interatividade | Menu mobile e rolagem suave |
-| **Font Awesome** | Ícones | Biblioteca gratuita e completa |
+## Tecnologias
 
-## 📁 Estrutura dos Arquivos
+| Tecnologia | Uso |
+|---|---|
+| HTML | Estrutura da página, seções e formulários |
+| CSS | Layout, cores, responsividade e estados visuais |
+| JavaScript | Manipulação do DOM, modais, calendário e carrinho de serviços |
+| Font Awesome | Ícones carregados externamente |
+| Google Maps | Mapas incorporados das unidades |
 
-```
-📦 Projeto Flowty
-├── 🌐 index.html          # Página principal (estrutura)
-├── 🎨 style.css           # Estilos visuais
-├── ⚡ script.js           # Funcionalidades JavaScript  
-├── 🖼️ flowty_logo.png     # Logotipo da clínica
-├── 📖 README.md           # Documentação (este arquivo)
-└── 📚 COMENTARIOS_DETALHADOS.md  # Guia didático completo
+## Executar localmente
+
+```bash
+git clone https://github.com/Guilherme-DEV-ALT/Flowty_landingpage.git
+cd Flowty_landingpage
+python -m http.server 8000
 ```
 
-## 🎨 Design e Cores
+Com Python instalado, abra **http://localhost:8000**. Alternativamente, abra `index.html` diretamente ou use a extensão Live Server do VS Code.
 
-O design foi baseado nas cores do logotipo da Flowty:
+Não é necessário instalar pacotes. Ícones, mapas e outros recursos externos dependem de acesso à internet.
 
-- 🟡 **Amarelo Dourado** (`#f1b229`) - Cor principal, transmite alegria e energia
-- 🔵 **Azul Escuro** (`#1e3d58`) - Cor secundária, transmite confiança e profissionalismo  
-- 🔷 **Azul Claro** (`#6fb6cc`) - Cor de destaque, suaviza o visual
-- ⚫ **Cinza Escuro** (`#2c3e50`) - Para textos principais
-- ⚪ **Cinza Claro** (`#f7f9fc`) - Para fundos suaves
+## Arquivos principais
 
-## 📱 Funcionalidades
+| Arquivo ou pasta | Responsabilidade |
+|---|---|
+| [index.html](index.html) | Conteúdo, navegação e componentes da interface |
+| [style.css](style.css) | Estilos e layout |
+| [script.js](script.js) | Interações e simulação de agendamento |
+| [images/](images/) | Logotipo e imagens utilizadas |
+| [COMENTARIOS_DETALHADOS.md](COMENTARIOS_DETALHADOS.md) | Material didático de apoio ao código |
 
-### 🧭 Navegação
-- Menu fixo no topo (sticky header)
-- Links internos com rolagem suave
-- Menu mobile responsivo com ícone "hambúrguer"
+## Roteiro para explorar a interface
 
-### 🎯 Seções
-1. **Hero** - Banner principal com chamada para ação
-2. **História** - Trajetória e missão da clínica  
-3. **Preços** - Tabela de serviços de estética organizadas em abas
-4. **Clínica** - Serviços médicos veterinários
-5. **Petshop** - Produtos e farmácia
-6. **Localização** - Mapa integrado do Google Maps
-7. **Contato** - Informações de contato e horários
+1. Navegue pelas seções e alterne as unidades do mapa.
+2. Escolha uma unidade no agendamento.
+3. Selecione uma data disponível e um horário.
+4. Adicione serviços e confira o total.
+5. Abra o resumo de confirmação e encerre a simulação.
 
-### ✨ Efeitos Visuais
-- Animações suaves nos hovers
-- Sombras realistas nos cards
-- Gradientes no banner principal
-- Efeito parallax na imagem de fundo
+## Decisões de implementação
 
-## 🚀 Como Usar
+O uso de JavaScript sem framework permite praticar eventos e atualização do DOM diretamente. A separação entre HTML, CSS e JavaScript facilita localizar a estrutura, o estilo e o comportamento da página.
 
-1. **Baixar os arquivos** para seu computador
-2. **Abrir index.html** no navegador
-3. **Personalizar** conforme necessário:
-   - Trocar logo por sua imagem
-   - Atualizar textos e informações
-   - Modificar cores no CSS
-   - Adicionar número real do WhatsApp
+O estado da simulação fica em memória durante a sessão. Para uso real, a disponibilidade e a confirmação precisariam ser validadas e armazenadas por um servidor.
 
-## 📚 Para Estudantes
+## Melhorias planejadas
 
-Este projeto é ideal para aprender:
+- [ ] Substituir datas fixas por um calendário dinâmico.
+- [ ] Revisar navegação por teclado e acessibilidade dos modais.
+- [ ] Configurar contatos e links definitivos.
+- [ ] Integrar uma API para disponibilidade e registro de reservas.
+- [ ] Adicionar verificação automatizada do fluxo de agendamento.
 
-- ✅ **HTML semântico** - uso correto das tags
-- ✅ **CSS moderno** - Flexbox, variáveis CSS, animações  
-- ✅ **JavaScript básico** - DOM manipulation, eventos
-- ✅ **Design responsivo** - site que funciona em qualquer tela
-- ✅ **Boas práticas** - código limpo e organizado
+## Contexto
 
-> 💡 **Dica**: Leia o arquivo `COMENTARIOS_DETALHADOS.md` para explicações linha por linha!
-
-## 🔧 Possíveis Melhorias
-
-### Nível Iniciante
-- [ ] Adicionar mais imagens reais
-- [ ] Criar formulário de contato funcional
-- [ ] Adicionar mais páginas (sobre, blog)
-
-### Nível Intermediário  
-- [ ] Sistema de agendamento online
-- [ ] Integração real com WhatsApp
-- [ ] Galeria de fotos dos pets
-- [ ] Sistema de avaliações
-
-### Nível Avançado
-- [ ] Backend com banco de dados
-- [ ] Painel administrativo
-- [ ] Sistema de pagamentos
-- [ ] PWA (Progressive Web App)
-
-## 📞 Contato
-
-Se você é estudante e tem dúvidas sobre o código, não hesite em perguntar! 
-
-**Lembre-se**: Todo programador experiente já foi iniciante um dia. Continue praticando! 🚀
-
----
-
-*Desenvolvido com 💛 para fins educacionais*
+Projeto educacional de portfólio de [Guilherme Souza](https://github.com/Guilherme-DEV-ALT), estudante de Análise e Desenvolvimento de Sistemas.
